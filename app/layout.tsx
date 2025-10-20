@@ -17,8 +17,11 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "clue. - Not the best, but the only data team you'll ever need",
-  description: "clue is your complete data team solution - AI-powered data analysis, insights, and actions",
+  title: "iclue. - Not the best, but the only data team you'll ever need",
+  description: "iclue is your complete data team solution - AI-powered data analysis, insights, and actions",
+  icons: {
+    icon: '/icon.svg',
+  },
 };
 
 export default function RootLayout({

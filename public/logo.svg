@@ -1,0 +1,6 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- iclue text in monospace style -->
+  <text x="10" y="28" font-family="monospace" font-size="24" font-weight="300" fill="white">iclue</text>
+  <!-- Blue dot accent -->
+  <circle cx="105" cy="25" r="4" fill="#60A5FA"/>
+</svg>

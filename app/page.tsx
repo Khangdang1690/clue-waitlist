@@ -59,7 +59,7 @@ export default function WaitlistPage() {
           {/* Left: Hero Text and Form */}
           <div className="space-y-8">
             <h1 className="text-6xl md:text-7xl font-light leading-tight tracking-tight font-mono">
-              <span className="text-white">clue</span>
+              <span className="text-white">iclue</span>
               <span className="text-blue-400">.</span>
             </h1>
 
@@ -127,17 +127,17 @@ export default function WaitlistPage() {
         <div className="text-center mb-12">
           <h2 className="text-3xl font-light mb-3 text-white font-mono">Frequently Asked Questions</h2>
           <p className="text-slate-400 font-light">
-            Everything you need to know about clue
+            Everything you need to know about iclue
           </p>
         </div>
 
         <Accordion type="single" collapsible className="w-full space-y-4">
           <AccordionItem value="item-1" className="border border-slate-800 px-6 bg-slate-900/50">
             <AccordionTrigger className="text-left font-light hover:no-underline text-white">
-              What is clue?
+              What is iclue?
             </AccordionTrigger>
             <AccordionContent className="text-slate-400 font-light">
-              clue is an AI-powered data analysis platform that automatically processes your data
+              iclue is an AI-powered data analysis platform that automatically processes your data
               from any source (Excel, CSV, databases, APIs) and generates actionable insights, reports,
               and recommendations without requiring any coding skills.
             </AccordionContent>
@@ -160,7 +160,7 @@ export default function WaitlistPage() {
               What data sources are supported?
             </AccordionTrigger>
             <AccordionContent className="text-slate-400 font-light">
-              clue supports Excel files, CSV files, SQL databases (PostgreSQL, MySQL, etc.),
+              iclue supports Excel files, CSV files, SQL databases (PostgreSQL, MySQL, etc.),
               REST APIs, and integrations with popular tools like Salesforce, HubSpot, Google Sheets,
               and more. We&apos;re continuously adding new integrations.
             </AccordionContent>
@@ -171,7 +171,7 @@ export default function WaitlistPage() {
               Do I need technical or coding skills?
             </AccordionTrigger>
             <AccordionContent className="text-slate-400 font-light">
-              No technical skills required! clue is designed for business users, analysts, and
+              No technical skills required! iclue is designed for business users, analysts, and
               decision-makers who want insights without writing SQL, Python, or any code. Simply upload
               your data and let the AI do the work.
             </AccordionContent>
@@ -182,7 +182,7 @@ export default function WaitlistPage() {
               What kind of insights and actions does it generate?
             </AccordionTrigger>
             <AccordionContent className="text-slate-400 font-light">
-              clue generates interactive dashboards, identifies trends and anomalies, creates
+              iclue generates interactive dashboards, identifies trends and anomalies, creates
               automated reports, drafts email summaries, suggests actions, and can even open tickets
               in tools like Jira for critical issues. It focuses on actionable insights, not just charts.
             </AccordionContent>
@@ -201,10 +201,10 @@ export default function WaitlistPage() {
 
           <AccordionItem value="item-7" className="border border-slate-800 px-6 bg-slate-900/50">
             <AccordionTrigger className="text-left font-light hover:no-underline text-white">
-              When will clue be available?
+              When will iclue be available?
             </AccordionTrigger>
             <AccordionContent className="text-slate-400 font-light">
-              We&apos;re currently in closed beta and will be launching publicly soon. Join the waitlist
+              The MVP will be available on November 1st. Join the waitlist
               to be among the first to get early access and exclusive updates about our launch.
             </AccordionContent>
           </AccordionItem>

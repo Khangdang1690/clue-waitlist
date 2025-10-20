@@ -1,0 +1,8 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dark background -->
+  <rect width="32" height="32" fill="#0F172A" rx="6"/>
+  <!-- Letter 'i' in white -->
+  <text x="9" y="24" font-family="monospace" font-size="20" font-weight="400" fill="white">i</text>
+  <!-- Blue dot accent -->
+  <circle cx="24" cy="8" r="3" fill="#60A5FA"/>
+</svg>
